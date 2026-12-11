@@ -21,13 +21,13 @@ The output sequence is deterministic: the same initial seed and clock sequence p
 
 ```text
 8bit-PRNG-using-LFSR/
-├── lfsr.v          # LFSR RTL design
-├── lfsr_tb.v       # Verilog testbench
-├── README.md       # Project documentation
-├── LICENSE         # MIT License
-├── .gitignore      # Excludes generated simulation files
+├── lfsr.v                    # LFSR RTL design
+├── lfsr_tb.v                 # Verilog testbench
+├── README.md                 # Project documentation
+├── LICENSE                   # MIT License
+├── .gitignore                # Excludes generated simulation files
 └── simulation/
-    └── lfsr_wave.vcd  # Optional waveform dump
+    └── lfsr_waveform.png     # Simulation waveform screenshot
 ```
 
 ## RTL Design
@@ -50,9 +50,9 @@ vcs -full64 -sverilog lfsr.v lfsr_tb.v -o simv
 ./simv
 ```
 
-The testbench should drive the clock and reset, observe the generated states, and produce a waveform dump if VCD recording is enabled in the testbench.
+The testbench drives the clock and reset, observes the generated states, and can produce a VCD waveform dump if VCD recording is enabled in the testbench.
 
-### View the waveform
+### View the VCD waveform
 
 If the testbench generates `lfsr_wave.vcd`, open it using a waveform viewer such as GTKWave:
 
@@ -60,15 +60,13 @@ If the testbench generates `lfsr_wave.vcd`, open it using a waveform viewer such
 gtkwave lfsr_wave.vcd
 ```
 
+The VCD file is a simulation dump generated locally; it is separate from the PNG waveform screenshot committed in the `simulation/` folder.
 
 ## Simulation Waveform
 
-The following waveform was obtained using Synopsys VCS
-and viewed in Synopsys DVE.
+The following waveform screenshot was obtained using Synopsys VCS and viewed in Synopsys DVE.
 
 ![LFSR Simulation Waveform](simulation/lfsr_waveform.png)
-
-
 
 ## Verification
 
@@ -88,7 +86,8 @@ Functional verification is performed by applying reset, providing clock cycles, 
 
 - Verilog HDL
 - Synopsys VCS
-- VCD waveform viewer (for example, GTKWave)
+- Synopsys DVE (waveform viewing)
+- GTKWave (optional VCD waveform viewer)
 - Git and GitHub
 
 ## License
