@@ -21,14 +21,22 @@ The output sequence is deterministic: the same initial seed and clock sequence p
 
 ```text
 8bit-PRNG-using-LFSR/
+├── docs/
+│   └── 8-Bit LFSR PRNG.pdf    # Project report
+├── simulation/
+│   └── lfsr_waveform.png     # Simulation waveform screenshot
 ├── lfsr.v                    # LFSR RTL design
 ├── lfsr_tb.v                 # Verilog testbench
 ├── README.md                 # Project documentation
 ├── LICENSE                   # MIT License
-├── .gitignore                # Excludes generated simulation files
-└── simulation/
-    └── lfsr_waveform.png     # Simulation waveform screenshot
+└── .gitignore                # Excludes generated simulation files
 ```
+
+## Project Report
+
+The complete project report, including the design explanation and simulation documentation, is available here:
+
+[**View / Download the 8-Bit LFSR PRNG Project Report (PDF)**](docs/8-Bit%20LFSR%20PRNG.pdf)
 
 ## RTL Design
 
