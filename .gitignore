@@ -1,0 +1,19 @@
+# Synopsys VCS generated files
+simv
+simv.daidir/
+csrc/
+ucli.key
+
+# Simulation logs and temporary outputs
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Waveform formats (keep VCD files trackable as project evidence)
+*.vpd
+*.fsdb
+
+# Operating system files
+.DS_Store
+Thumbs.db
