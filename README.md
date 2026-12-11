@@ -60,6 +60,16 @@ If the testbench generates `lfsr_wave.vcd`, open it using a waveform viewer such
 gtkwave lfsr_wave.vcd
 ```
 
+
+## Simulation Waveform
+
+The following waveform was obtained using Synopsys VCS
+and viewed in Synopsys DVE.
+
+![LFSR Simulation Waveform](simulation/lfsr_waveform.png)
+
+
+
 ## Verification
 
 Functional verification is performed by applying reset, providing clock cycles, and observing the LFSR output. The waveform can be used to inspect state transitions and confirm that the register shifts according to the RTL feedback equation.
